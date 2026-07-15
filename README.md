@@ -27,4 +27,4 @@ The goal of this project is to demonstrate JavaScript concepts such as DOM manip
 Author
 
 Muneeza Fatima
-Frontend Web Developer
+Frontend Web Developer.
